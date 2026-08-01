@@ -2,8 +2,6 @@
 
 A production-oriented e-commerce REST API built with **Java 21**, **Spring Boot**, **Spring Security**, **JWT**, **PostgreSQL**, and **Flyway**.
 
-This project was developed with support from **AI tools** during code review, testing, and documentation.
-
 The system provides secure authentication, refresh-token session management, persistent shopping carts, product and inventory management, order processing, reviews, administration, database migrations, API documentation, containerization, and automated testing.
 
 ---
